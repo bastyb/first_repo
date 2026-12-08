@@ -1,1 +1,3 @@
 Dies ist meine erste Repo für Git
+
+Jetzt schreibe ich meine erste Änderung in die Datei.
