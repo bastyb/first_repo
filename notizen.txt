@@ -1,1 +1,3 @@
 Meine Notizen zu diesem Repo in Git
+
+Untracked heißt: Git kennt die Datei noch nicht.
