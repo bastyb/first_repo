@@ -1,4 +1,4 @@
-Hallo Git, heute lerne ich Merge-Konflikte.
+Hallo Git, schön dich zu sehen! Heute lerne ich Merge-Konflikte.
 Jetzt schreibe ich meine erste Änderung in die Datei.
 Jetzt kommt meine zweite Änderung.!
 Wichtige Änderung in main.
