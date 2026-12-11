@@ -3,3 +3,4 @@ Diese Zeile habe ich auf GitHub und auf meinem Computer geändert.
 Jetzt kommt meine zweite Änderung.!
 Wichtige Änderung in main.
 Neue Zeile aus meinem Feature-Branch (sowie entfernen von zwischenzeilen)
+Kontakt: Bastian Boes
